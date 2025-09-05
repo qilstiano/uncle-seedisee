@@ -1,0 +1,16 @@
+{
+  "name": "cdc-vouchers-enhanced-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape.js",
+    "generate-csv": "node generate-csv.js",
+    "enhance": "node google-enhanced-scraper.js",
+    "full-run": "npm run scrape && npm run generate-csv && npm run enhance"
+  },
+  "dependencies": {
+    "fs-extra": "^11.1.1",
+    "jsdom": "^22.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
