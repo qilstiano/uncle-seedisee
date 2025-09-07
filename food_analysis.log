@@ -1,0 +1,27 @@
+2025-09-07 02:14:24,309 - INFO - Loading global model: openbmb/MiniCPM-Llama3-V-2_5
+2025-09-07 02:14:30,825 - INFO - vision_config is None, using default vision config
+2025-09-07 02:14:32,852 - INFO - Using device: cpu
+2025-09-07 02:14:32,853 - INFO - Loading model and processor...
+2025-09-07 02:14:39,107 - INFO - vision_config is None, using default vision config
+2025-09-07 02:19:06,009 - INFO - Loading global model: openbmb/MiniCPM-Llama3-V-2_5
+2025-09-07 02:19:12,086 - INFO - vision_config is None, using default vision config
+2025-09-07 02:19:14,759 - INFO - Using device: cpu
+2025-09-07 02:19:14,759 - INFO - Loading model and processor...
+2025-09-07 02:19:20,019 - INFO - vision_config is None, using default vision config
+2025-09-07 02:20:11,988 - INFO - Loading global model: openbmb/MiniCPM-Llama3-V-2_5
+2025-09-07 02:20:17,446 - INFO - vision_config is None, using default vision config
+2025-09-07 02:20:19,438 - INFO - Using device: cpu
+2025-09-07 02:20:19,439 - INFO - Loading model and processor...
+2025-09-07 02:20:24,992 - INFO - vision_config is None, using default vision config
+2025-09-07 02:25:24,494 - INFO - Loading global model: openbmb/MiniCPM-Llama3-V-2_5
+2025-09-07 02:25:33,326 - INFO - vision_config is None, using default vision config
+2025-09-07 02:25:35,327 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-07 02:25:35,329 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-07 02:25:35,329 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-07 02:25:35,330 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-07 02:25:35,336 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-07 02:25:35,337 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-07 02:25:35,342 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-07 02:30:09,662 - INFO - Using device: cpu
+2025-09-07 02:30:09,663 - INFO - Loading model and processor...
+2025-09-07 02:30:17,526 - INFO - vision_config is None, using default vision config
